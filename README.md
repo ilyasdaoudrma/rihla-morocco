@@ -23,7 +23,7 @@
 
 ### Not a video. The city is really there.
 
-Pick a city on the map and land in it. Then drag to turn, pinch to zoom, and tap a place to read about it. Boats move, clouds drift, and every city has its own light. This is Tangier, recorded in the app:
+Pick a city on the map and land in it. Then drag to turn, pinch to zoom, and tap a place to read about it. Boats move, clouds drift, and every city has its own light. Rihla picks the graphics your phone or computer can handle, from Low to Very high, and you can change them like in a game. This is Tangier, recorded in the app:
 
 <a href="https://rihla-maroc.vercel.app"><img src="media/3d/live-city.webp" width="100%" alt="Screen recording of Tangier in Rihla: the live 3D city turns while the camera is dragged from the medina to the open sea" /></a>
 
@@ -82,7 +82,7 @@ One orange. 26 cities. 60 seconds. Every place is a 3D set, and every jump lands
 | **The app** | Next.js 16, React 19, TypeScript, PostgreSQL |
 | **The 3D** | Three.js, MapLibre, GSAP, Blender |
 | **The AI guide** | Language models that may only answer from the guide |
-| **Tested** | 1,029 unit tests passed on 28 December 2026, and 183 browser tests on 25 December |
+| **Tested** | 1,176 unit tests passed on 29 December 2026, and 183 browser tests on 25 December |
 | **Fast and open to all** | Lighthouse on the pages measured, 25 December: 96–97 for phone speed, 100 for accessibility and 100 for SEO |
 | **Private** | No account and no tracking cookies. Visits are only counted anonymously |
 
